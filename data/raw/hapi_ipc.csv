@@ -2088,7 +2088,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD12,Gedaref,SD12078,Al Galabat Al Gharbyah - Kassab,all,second projection,221891,1.0,2026-10-01,2027-01-31
 2,SD12,Gedaref,SD12078,Al Galabat Al Gharbyah - Kassab,3+,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD12,Gedaref,SD12078,Al Galabat Al Gharbyah - Kassab,1,second projection,0,0.0,2026-10-01,2027-01-31
-2,SD12,Gedaref,SD12084,Ar Rahad,3+,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD12,Gedaref,SD12078,Al Galabat Al Gharbyah - Kassab,2,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD12,Gedaref,SD12078,Al Galabat Al Gharbyah - Kassab,3,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD12,Gedaref,SD12078,Al Galabat Al Gharbyah - Kassab,4,second projection,0,0.0,2026-10-01,2027-01-31
@@ -2150,6 +2149,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD12,Gedaref,SD12084,Ar Rahad,4,first projection,0,0.0,2026-06-01,2026-09-30
 2,SD12,Gedaref,SD12084,Ar Rahad,5,first projection,0,0.0,2026-06-01,2026-09-30
 2,SD12,Gedaref,SD12084,Ar Rahad,all,second projection,305024,1.0,2026-10-01,2027-01-31
+2,SD12,Gedaref,SD12084,Ar Rahad,3+,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD12,Gedaref,SD12084,Ar Rahad,1,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD12,Gedaref,SD12084,Ar Rahad,2,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD12,Gedaref,SD12084,Ar Rahad,3,second projection,0,0.0,2026-10-01,2027-01-31
@@ -5100,7 +5100,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD06,Central Darfur,SD06130,Mukjar,1,current,6799,0.15,2026-02-01,2026-05-31
 2,SD06,Central Darfur,SD06130,Mukjar,2,current,18132,0.4,2026-02-01,2026-05-31
 2,SD06,Central Darfur,SD06130,Mukjar,3,current,13599,0.3,2026-02-01,2026-05-31
-2,SD01,Khartoum,SD01001,Jebel Awlia,1,first projection,0,0.0,2026-06-01,2026-09-30
 2,SD06,Central Darfur,SD06130,Mukjar,4,current,6799,0.15,2026-02-01,2026-05-31
 2,SD06,Central Darfur,SD06130,Mukjar,5,current,0,0.0,2026-02-01,2026-05-31
 2,SD06,Central Darfur,SD06130,Mukjar,all,first projection,45329,1.0,2026-06-01,2026-09-30
@@ -5129,6 +5128,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD06,Central Darfur,SD06132,Shamal Jabal Marrah,1,first projection,0,0.0,2026-06-01,2026-09-30
 2,SD06,Central Darfur,SD06132,Shamal Jabal Marrah,2,first projection,0,0.0,2026-06-01,2026-09-30
 2,SD06,Central Darfur,SD06132,Shamal Jabal Marrah,3,first projection,0,0.0,2026-06-01,2026-09-30
+2,SD01,Khartoum,SD01005,Karrari,5,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD06,Central Darfur,SD06132,Shamal Jabal Marrah,4,first projection,0,0.0,2026-06-01,2026-09-30
 2,SD06,Central Darfur,SD06132,Shamal Jabal Marrah,5,first projection,0,0.0,2026-06-01,2026-09-30
 2,SD06,Central Darfur,SD06132,Shamal Jabal Marrah,all,second projection,194886,1.0,2026-10-01,2027-01-31
@@ -5156,7 +5156,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD06,Central Darfur,SD06138,Zalingi,3+,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD06,Central Darfur,SD06138,Zalingi,1,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD06,Central Darfur,SD06138,Zalingi,2,second projection,0,0.0,2026-10-01,2027-01-31
-2,SD01,Khartoum,SD01001,Jebel Awlia,2,first projection,0,0.0,2026-06-01,2026-09-30
 2,SD06,Central Darfur,SD06138,Zalingi,3,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD06,Central Darfur,SD06138,Zalingi,4,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD06,Central Darfur,SD06138,Zalingi,5,second projection,0,0.0,2026-10-01,2027-01-31
@@ -5274,6 +5273,8 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD01,Khartoum,SD01001,Jebel Awlia,5,current,0,0.0,2026-02-01,2026-05-31
 2,SD01,Khartoum,SD01001,Jebel Awlia,all,first projection,1163559,1.0,2026-06-01,2026-09-30
 2,SD01,Khartoum,SD01001,Jebel Awlia,3+,first projection,0,0.0,2026-06-01,2026-09-30
+2,SD01,Khartoum,SD01001,Jebel Awlia,1,first projection,0,0.0,2026-06-01,2026-09-30
+2,SD01,Khartoum,SD01001,Jebel Awlia,2,first projection,0,0.0,2026-06-01,2026-09-30
 2,SD01,Khartoum,SD01001,Jebel Awlia,3,first projection,0,0.0,2026-06-01,2026-09-30
 2,SD01,Khartoum,SD01001,Jebel Awlia,4,first projection,0,0.0,2026-06-01,2026-09-30
 2,SD01,Khartoum,SD01001,Jebel Awlia,5,first projection,0,0.0,2026-06-01,2026-09-30
@@ -5304,7 +5305,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD01,Khartoum,SD01005,Karrari,2,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD01,Khartoum,SD01005,Karrari,3,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD01,Khartoum,SD01005,Karrari,4,second projection,0,0.0,2026-10-01,2027-01-31
-2,SD01,Khartoum,SD01005,Karrari,5,second projection,0,0.0,2026-10-01,2027-01-31
 2,SD01,Khartoum,SD01007,Khartoum,all,current,85418,1.0,2026-02-01,2026-05-31
 2,SD01,Khartoum,SD01007,Khartoum,3+,current,29897,0.35,2026-02-01,2026-05-31
 2,SD01,Khartoum,SD01007,Khartoum,1,current,21355,0.25,2026-02-01,2026-05-31
@@ -6263,6 +6263,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD07,South Kordofan,SD07106,At Tadamon - SK,all,first projection,45429,1.0,2025-10-01,2026-01-31
 2,SD07,South Kordofan,SD07106,At Tadamon - SK,3+,first projection,18171,0.4,2025-10-01,2026-01-31
 2,SD07,South Kordofan,SD07106,At Tadamon - SK,1,first projection,11357,0.25,2025-10-01,2026-01-31
+2,SD08,Blue Nile,SD08106,Al Kurmuk,5,current,0,0.0,2025-09-01,2025-09-30
 2,SD07,South Kordofan,SD07106,At Tadamon - SK,2,first projection,15900,0.35,2025-10-01,2026-01-31
 2,SD07,South Kordofan,SD07106,At Tadamon - SK,3,first projection,15900,0.35,2025-10-01,2026-01-31
 2,SD07,South Kordofan,SD07106,At Tadamon - SK,4,first projection,2271,0.05,2025-10-01,2026-01-31
@@ -6322,7 +6323,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD08,Blue Nile,SD08106,Al Kurmuk,2,current,12500,0.25,2025-09-01,2025-09-30
 2,SD08,Blue Nile,SD08106,Al Kurmuk,3,current,20000,0.4,2025-09-01,2025-09-30
 2,SD08,Blue Nile,SD08106,Al Kurmuk,4,current,15000,0.3,2025-09-01,2025-09-30
-2,SD08,Blue Nile,SD08106,Al Kurmuk,5,current,0,0.0,2025-09-01,2025-09-30
 2,SD08,Blue Nile,SD08106,Al Kurmuk,all,first projection,50000,1.0,2025-10-01,2026-01-31
 2,SD08,Blue Nile,SD08106,Al Kurmuk,3+,first projection,25000,0.5,2025-10-01,2026-01-31
 2,SD08,Blue Nile,SD08106,Al Kurmuk,1,first projection,5000,0.1,2025-10-01,2026-01-31
@@ -6414,7 +6414,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD08,Blue Nile,SD08108,At Tadamon - BN,3,first projection,12945,0.4,2025-10-01,2026-01-31
 2,SD08,Blue Nile,SD08108,At Tadamon - BN,4,first projection,3236,0.1,2025-10-01,2026-01-31
 2,SD08,Blue Nile,SD08108,At Tadamon - BN,5,first projection,0,0.0,2025-10-01,2026-01-31
-2,SD05,East Darfur,SD05140,Abu Jabrah,5,first projection,0,0.0,2025-10-01,2026-01-31
 2,SD08,Blue Nile,SD08108,At Tadamon - BN,all,second projection,32363,1.0,2026-02-01,2026-05-31
 2,SD08,Blue Nile,SD08108,At Tadamon - BN,3+,second projection,19417,0.6,2026-02-01,2026-05-31
 2,SD08,Blue Nile,SD08108,At Tadamon - BN,1,second projection,3236,0.1,2026-02-01,2026-05-31
@@ -6477,6 +6476,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD05,East Darfur,SD05140,Abu Jabrah,2,first projection,64999,0.35,2025-10-01,2026-01-31
 2,SD05,East Darfur,SD05140,Abu Jabrah,3,first projection,55713,0.3,2025-10-01,2026-01-31
 2,SD05,East Darfur,SD05140,Abu Jabrah,4,first projection,9285,0.05,2025-10-01,2026-01-31
+2,SD05,East Darfur,SD05140,Abu Jabrah,5,first projection,0,0.0,2025-10-01,2026-01-31
 2,SD05,East Darfur,SD05140,Abu Jabrah,all,second projection,185712,1.0,2026-02-01,2026-05-31
 2,SD05,East Darfur,SD05140,Abu Jabrah,3+,second projection,74284,0.4,2026-02-01,2026-05-31
 2,SD05,East Darfur,SD05140,Abu Jabrah,1,second projection,46428,0.25,2026-02-01,2026-05-31
@@ -11027,7 +11027,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD15,Aj Jazirah,,,2,first projection,729402,0.2,2024-10-01,2024-11-30
 2,SD15,Aj Jazirah,,,3,first projection,1458804,0.4,2024-10-01,2024-11-30
 2,SD15,Aj Jazirah,,,4,first projection,1239983,0.34,2024-10-01,2024-11-30
-2,SD08,Blue Nile,SD08107,Ar Rusayris,5,first projection,0,0.0,2024-10-01,2024-11-30
 2,SD15,Aj Jazirah,,,5,first projection,36470,0.01,2024-10-01,2024-11-30
 2,SD15,Aj Jazirah,,,all,second projection,3647010,1.0,2024-12-01,2025-05-31
 2,SD15,Aj Jazirah,,,3+,second projection,2735258,0.75,2024-12-01,2025-05-31
@@ -11084,6 +11083,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD08,Blue Nile,SD08107,Ar Rusayris,2,first projection,100780,0.4,2024-10-01,2024-11-30
 2,SD08,Blue Nile,SD08107,Ar Rusayris,3,first projection,75585,0.3,2024-10-01,2024-11-30
 2,SD08,Blue Nile,SD08107,Ar Rusayris,4,first projection,25195,0.1,2024-10-01,2024-11-30
+2,SD08,Blue Nile,SD08107,Ar Rusayris,5,first projection,0,0.0,2024-10-01,2024-11-30
 2,SD08,Blue Nile,SD08107,Ar Rusayris,all,second projection,251949,1.0,2024-12-01,2025-05-31
 2,SD08,Blue Nile,SD08107,Ar Rusayris,3+,second projection,100780,0.4,2024-12-01,2025-05-31
 2,SD08,Blue Nile,SD08107,Ar Rusayris,1,second projection,50390,0.2,2024-12-01,2025-05-31
@@ -11196,7 +11196,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD03,South Darfur,,,3,first projection,226821,0.35,2024-10-01,2024-11-30
 2,SD03,South Darfur,,,4,first projection,226821,0.35,2024-10-01,2024-11-30
 2,SD03,South Darfur,,,5,first projection,32403,0.05,2024-10-01,2024-11-30
-2,SD11,Kassala,,,3,first projection,115981,0.3,2024-10-01,2024-11-30
 2,SD03,South Darfur,,,all,second projection,648061,1.0,2024-12-01,2025-05-31
 2,SD03,South Darfur,,,3+,second projection,487563,0.75,2024-12-01,2025-05-31
 2,SD03,South Darfur,,,1,second projection,64806,0.1,2024-12-01,2025-05-31
@@ -11333,6 +11332,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD02,North Darfur,,,all,first projection,466815,1.0,2024-10-01,2024-11-30
 2,SD02,North Darfur,,,3+,first projection,256748,0.55,2024-10-01,2024-11-30
 2,SD02,North Darfur,,,1,first projection,70022,0.15,2024-10-01,2024-11-30
+2,SD11,Kassala,SD11058,Reifi Hamashkureib,2,first projection,121713,0.3,2024-10-01,2024-11-30
 2,SD02,North Darfur,,,2,first projection,140045,0.3,2024-10-01,2024-11-30
 2,SD02,North Darfur,,,3,first projection,163385,0.35,2024-10-01,2024-11-30
 2,SD02,North Darfur,,,4,first projection,93363,0.2,2024-10-01,2024-11-30
@@ -11444,6 +11444,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD06,Central Darfur,,,5,second projection,0,0.0,2024-12-01,2025-05-31
 2,SD06,Central Darfur,,,all,first projection,282079,1.0,2024-10-01,2024-11-30
 2,SD06,Central Darfur,,,3+,first projection,169248,0.6,2024-10-01,2024-11-30
+2,SD11,Kassala,SD11058,Reifi Hamashkureib,3,first projection,141999,0.35,2024-10-01,2024-11-30
 2,SD06,Central Darfur,,,1,first projection,42312,0.15,2024-10-01,2024-11-30
 2,SD06,Central Darfur,,,2,first projection,70520,0.25,2024-10-01,2024-11-30
 2,SD06,Central Darfur,,,3,first projection,112832,0.4,2024-10-01,2024-11-30
@@ -11501,8 +11502,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD11,Kassala,SD11058,Reifi Hamashkureib,all,first projection,405710,1.0,2024-10-01,2024-11-30
 2,SD11,Kassala,SD11058,Reifi Hamashkureib,3+,first projection,223141,0.55,2024-10-01,2024-11-30
 2,SD11,Kassala,SD11058,Reifi Hamashkureib,1,first projection,60857,0.15,2024-10-01,2024-11-30
-2,SD11,Kassala,SD11058,Reifi Hamashkureib,2,first projection,121713,0.3,2024-10-01,2024-11-30
-2,SD11,Kassala,SD11058,Reifi Hamashkureib,3,first projection,141999,0.35,2024-10-01,2024-11-30
 2,SD11,Kassala,SD11058,Reifi Hamashkureib,4,first projection,81142,0.2,2024-10-01,2024-11-30
 2,SD11,Kassala,SD11058,Reifi Hamashkureib,5,first projection,0,0.0,2024-10-01,2024-11-30
 2,SD11,Kassala,SD11058,Reifi Hamashkureib,all,second projection,405710,1.0,2024-12-01,2025-05-31
@@ -11530,6 +11529,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD11,Kassala,,,3+,first projection,154641,0.4,2024-10-01,2024-11-30
 2,SD11,Kassala,,,1,first projection,96651,0.25,2024-10-01,2024-11-30
 2,SD11,Kassala,,,2,first projection,135311,0.35,2024-10-01,2024-11-30
+2,SD11,Kassala,,,3,first projection,115981,0.3,2024-10-01,2024-11-30
 2,SD11,Kassala,,,4,first projection,38660,0.1,2024-10-01,2024-11-30
 2,SD11,Kassala,,,5,first projection,0,0.0,2024-10-01,2024-11-30
 2,SD11,Kassala,,,all,second projection,386603,1.0,2024-12-01,2025-05-31
@@ -12218,6 +12218,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD06,Central Darfur,,,3,second projection,199143,0.35,2024-10-01,2025-02-28
 2,SD06,Central Darfur,,,4,second projection,142245,0.25,2024-10-01,2025-02-28
 2,SD06,Central Darfur,,,5,second projection,0,0.0,2024-10-01,2025-02-28
+2,SD12,Gedaref,SD12074,Al Fao,3+,second projection,109223,0.25,2024-10-01,2025-02-28
 2,SD06,Central Darfur,,,all,current,781791,1.0,2024-04-01,2024-05-31
 2,SD06,Central Darfur,,,3+,current,390895,0.5,2024-04-01,2024-05-31
 2,SD06,Central Darfur,,,1,current,117269,0.15,2024-04-01,2024-05-31
@@ -12275,7 +12276,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD12,Gedaref,SD12074,Al Fao,4,first projection,21845,0.05,2024-06-01,2024-09-30
 2,SD12,Gedaref,SD12074,Al Fao,5,first projection,0,0.0,2024-06-01,2024-09-30
 2,SD12,Gedaref,SD12074,Al Fao,all,second projection,436892,1.0,2024-10-01,2025-02-28
-2,SD12,Gedaref,SD12074,Al Fao,3+,second projection,109223,0.25,2024-10-01,2025-02-28
 2,SD12,Gedaref,SD12074,Al Fao,1,second projection,131068,0.3,2024-10-01,2025-02-28
 2,SD12,Gedaref,SD12074,Al Fao,2,second projection,196601,0.45,2024-10-01,2025-02-28
 2,SD12,Gedaref,SD12074,Al Fao,3,second projection,109223,0.25,2024-10-01,2025-02-28
@@ -14107,6 +14107,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD02,North Darfur,,,2,second projection,107847,0.4,2024-10-01,2025-02-28
 2,SD02,North Darfur,,,3,second projection,80885,0.3,2024-10-01,2025-02-28
 2,SD02,North Darfur,,,4,second projection,26962,0.1,2024-10-01,2025-02-28
+2,SD09,White Nile,SD09046,Rabak,1,second projection,94300,0.2,2024-10-01,2025-02-28
 2,SD02,North Darfur,,,5,second projection,0,0.0,2024-10-01,2025-02-28
 2,SD02,North Darfur,,,all,current,234381,1.0,2024-04-01,2024-05-31
 2,SD02,North Darfur,,,3+,current,128909,0.55,2024-04-01,2024-05-31
@@ -14166,7 +14167,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD09,White Nile,SD09046,Rabak,5,first projection,0,0.0,2024-06-01,2024-09-30
 2,SD09,White Nile,SD09046,Rabak,all,second projection,471499,1.0,2024-10-01,2025-02-28
 2,SD09,White Nile,SD09046,Rabak,3+,second projection,212175,0.45,2024-10-01,2025-02-28
-2,SD09,White Nile,SD09046,Rabak,1,second projection,94300,0.2,2024-10-01,2025-02-28
 2,SD09,White Nile,SD09046,Rabak,2,second projection,165025,0.35,2024-10-01,2025-02-28
 2,SD09,White Nile,SD09046,Rabak,3,second projection,141450,0.3,2024-10-01,2025-02-28
 2,SD09,White Nile,SD09046,Rabak,4,second projection,70725,0.15,2024-10-01,2025-02-28
@@ -14532,6 +14532,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD07,South Kordofan,SD07104,Abu Kershola,3+,second projection,51173,0.45,2023-10-01,2024-02-29
 2,SD07,South Kordofan,SD07104,Abu Kershola,1,second projection,17057,0.15,2023-10-01,2024-02-29
 2,SD07,South Kordofan,SD07104,Abu Kershola,2,second projection,45486,0.4,2023-10-01,2024-02-29
+2,SD07,South Kordofan,SD07108,Ghadeer,3+,second projection,23230,0.4,2023-10-01,2024-02-29
 2,SD07,South Kordofan,SD07104,Abu Kershola,3,second projection,39801,0.35,2023-10-01,2024-02-29
 2,SD07,South Kordofan,SD07104,Abu Kershola,4,second projection,11372,0.1,2023-10-01,2024-02-29
 2,SD07,South Kordofan,SD07104,Abu Kershola,5,second projection,0,0.0,2023-10-01,2024-02-29
@@ -14592,7 +14593,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD07,South Kordofan,SD07095,Dilling,4,second projection,48458,0.2,2023-10-01,2024-02-29
 2,SD07,South Kordofan,SD07095,Dilling,5,second projection,0,0.0,2023-10-01,2024-02-29
 2,SD07,South Kordofan,SD07108,Ghadeer,all,second projection,58074,1.0,2023-10-01,2024-02-29
-2,SD07,South Kordofan,SD07108,Ghadeer,3+,second projection,23230,0.4,2023-10-01,2024-02-29
 2,SD07,South Kordofan,SD07108,Ghadeer,1,second projection,11615,0.2,2023-10-01,2024-02-29
 2,SD07,South Kordofan,SD07108,Ghadeer,2,second projection,23230,0.4,2023-10-01,2024-02-29
 2,SD07,South Kordofan,SD07108,Ghadeer,3,second projection,20326,0.35,2023-10-01,2024-02-29
@@ -17451,6 +17451,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD13,North Kordofan,SD13028,Um Dam Haj Ahmed,3+,first projection,50629,0.35,2023-07-01,2023-09-30
 2,SD13,North Kordofan,SD13028,Um Dam Haj Ahmed,1,first projection,28931,0.2,2023-07-01,2023-09-30
 2,SD13,North Kordofan,SD13028,Um Dam Haj Ahmed,2,first projection,65095,0.45,2023-07-01,2023-09-30
+2,SD18,West Kordofan,SD18105,Al Khiwai,3+,current,33180,0.35,2023-06-01,2023-06-30
 2,SD13,North Kordofan,SD13028,Um Dam Haj Ahmed,3,first projection,36164,0.25,2023-07-01,2023-09-30
 2,SD13,North Kordofan,SD13028,Um Dam Haj Ahmed,4,first projection,14465,0.1,2023-07-01,2023-09-30
 2,SD13,North Kordofan,SD13028,Um Dam Haj Ahmed,5,first projection,0,0.0,2023-07-01,2023-09-30
@@ -17511,7 +17512,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD18,West Kordofan,SD18103,Al Dibab,4,first projection,16604,0.2,2023-07-01,2023-09-30
 2,SD18,West Kordofan,SD18103,Al Dibab,5,first projection,0,0.0,2023-07-01,2023-09-30
 2,SD18,West Kordofan,SD18105,Al Khiwai,all,current,94801,1.0,2023-06-01,2023-06-30
-2,SD18,West Kordofan,SD18105,Al Khiwai,3+,current,33180,0.35,2023-06-01,2023-06-30
 2,SD18,West Kordofan,SD18105,Al Khiwai,1,current,18960,0.2,2023-06-01,2023-06-30
 2,SD18,West Kordofan,SD18105,Al Khiwai,2,current,42660,0.45,2023-06-01,2023-06-30
 2,SD18,West Kordofan,SD18105,Al Khiwai,3,current,18960,0.2,2023-06-01,2023-06-30
@@ -17873,6 +17873,7 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD07,South Kordofan,SD07093,Ar Rashad,2,first projection,22223,0.3,2023-07-01,2023-09-30
 2,SD07,South Kordofan,SD07093,Ar Rashad,3,first projection,25926,0.35,2023-07-01,2023-09-30
 2,SD07,South Kordofan,SD07093,Ar Rashad,4,first projection,11111,0.15,2023-07-01,2023-09-30
+2,SD14,Sennar,SD14041,As Suki,4,current,19962,0.05,2023-06-01,2023-06-30
 2,SD07,South Kordofan,SD07093,Ar Rashad,5,first projection,0,0.0,2023-07-01,2023-09-30
 2,SD07,South Kordofan,SD07089,Talawdi,all,current,45398,1.0,2023-06-01,2023-06-30
 2,SD07,South Kordofan,SD07089,Talawdi,3+,current,20428,0.45,2023-06-01,2023-06-30
@@ -17935,7 +17936,6 @@ admin_level,admin1_code,admin1_name,admin2_code,admin2_name,ipc_phase,ipc_type,p
 2,SD14,Sennar,SD14041,As Suki,1,current,179662,0.45,2023-06-01,2023-06-30
 2,SD14,Sennar,SD14041,As Suki,2,current,159699,0.4,2023-06-01,2023-06-30
 2,SD14,Sennar,SD14041,As Suki,3,current,39924,0.1,2023-06-01,2023-06-30
-2,SD14,Sennar,SD14041,As Suki,4,current,19962,0.05,2023-06-01,2023-06-30
 2,SD14,Sennar,SD14041,As Suki,5,current,0,0.0,2023-06-01,2023-06-30
 2,SD14,Sennar,SD14041,As Suki,all,first projection,399249,1.0,2023-07-01,2023-09-30
 2,SD14,Sennar,SD14041,As Suki,3+,first projection,79849,0.2,2023-07-01,2023-09-30
